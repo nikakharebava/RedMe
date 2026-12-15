@@ -1,22 +1,25 @@
-<img src="/_storage/_img/RedMeLogo.jpg" width="40%">
+<img src="assets/logo.jpg" width="40%">
 
-# RedMe :drop_of_blood:	
-I'm **Nika Kharebava** This repository is documenting everything I'm doing regarding penetration testing/red teaming/exploit dev, any kind of red team activities, in hopes that this will be useful for someone else too other than just me demonstrating the work I've done.
+# RedMe :drop_of_blood:
 
+I'm **Nika Kharebava**. This repository documents my penetration testing, red teaming and exploit development work, in the hope that it's useful to others and shows what I've done.
 
-**[LinkedIn](https://www.linkedin.com/in/nkharebava/)**  
-**[Twitter](https://twitter.com/kharebava_nika)**  
+**[LinkedIn](https://www.linkedin.com/in/nkharebava/)** · **[Twitter](https://twitter.com/kharebava_nika)**
 
+## Contents
 
-## Index
-**Pentest Labs Walkthroughs** :mag:	
-- [Pentest Labs index](/_writeups/_pentest_labs/pentest_labs_head.md) - this is literally walkthroughs of some HTB, tryhackme and other labs available online.
+| | Section | What's inside |
+|---|---|---|
+| :mag: | [Pentest Labs](writeups/pentest-labs/) | HTB walkthroughs - [roadmap](writeups/pentest-labs/ROADMAP.md) |
+| :microbe: | [MalDev](writeups/maldev/) | Malware development notes *(coming soon)* |
+| :books: | [Resources](resources/) | Cheat sheets and references |
 
-### MALDEV :microbe:	
-<img src="/_storage/_img/MaldevLogo.png" width="40%">
-This module is purely dedicated to malware development topics 
+## Latest writeups
 
-- [Index](/_writeups/_maldev/maldev_head.md) - You can list the Malware Development module here.
-
-### Misc
-<img src="/_storage/_img/Random Papers.png" width="40%">
+- [HTB - Remote](writeups/pentest-labs/htb/remote/) 🚧
+- [HTB - NetMon](writeups/pentest-labs/htb/netmon/)
+- [HTB - Ready](writeups/pentest-labs/htb/ready/)
+- [HTB - Tabby](writeups/pentest-labs/htb/tabby/)
+- [HTB - Jerry](writeups/pentest-labs/htb/jerry/)
+- [HTB - Help](writeups/pentest-labs/htb/help/)
+- [HTB - Lame](writeups/pentest-labs/htb/lame/)
