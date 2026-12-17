@@ -7,7 +7,7 @@ pagination.pagerSize = 10
   unsafe = true
 
 [markup.highlight]
-  style = "github"
+  style = "monokai"
   lineNos = false
   codeFences = true
   guessSyntax = true
