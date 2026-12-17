@@ -1,22 +1,12 @@
-<img src="/_storage/_img/RedMeLogo.jpg" width="40%">
+<img src="static/img/redme-logo-new.png" width="250">
 
-# RedMe :drop_of_blood:	
-I'm **Nika Kharebava** This repository is documenting everything I'm doing regarding penetration testing/red teaming/exploit dev, any kind of red team activities, in hopes that this will be useful for someone else too other than just me demonstrating the work I've done.
+# RedMe
 
+I'm **Nika Kharebava**. This repository is a Hugo blog documenting everything I'm doing regarding penetration testing, red teaming, and exploit development — in hopes that this will be useful for someone else too.
 
-**[LinkedIn](https://www.linkedin.com/in/nkharebava/)**  
-**[Twitter](https://twitter.com/kharebava_nika)**  
+**[Blog](https://nikakharebava.github.io/RedMe/)** · **[LinkedIn](https://www.linkedin.com/in/nkharebava/)** · **[Twitter](https://twitter.com/kharebava_nika)**
 
+## Sections
 
-## Index
-**Pentest Labs Walkthroughs** :mag:	
-- [Pentest Labs index](/_writeups/_pentest_labs/pentest_labs_head.md) - this is literally walkthroughs of some HTB, tryhackme and other labs available online.
-
-### MALDEV :microbe:	
-<img src="/_storage/_img/MaldevLogo.png" width="40%">
-This module is purely dedicated to malware development topics 
-
-- [Index](/_writeups/_maldev/maldev_head.md) - You can list the Malware Development module here.
-
-### Misc
-<img src="/_storage/_img/Random Papers.png" width="40%">
+- **[Pentest Labs](https://nikakharebava.github.io/RedMe/pentest-labs/)** — Walkthroughs of HTB, TryHackMe, and other lab machines.
+- **[MalDev](https://nikakharebava.github.io/RedMe/maldev/)** — Malware development topics and research.
