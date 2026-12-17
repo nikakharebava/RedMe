@@ -4,7 +4,7 @@ title: "RedMe"
 
 # RedMe
 
-![RedMe Logo](/img/RedMeLogo.jpg)
+![RedMe Logo](/RedMe/img/RedMeLogo.jpg)
 
 I'm **Nika Kharebava**. This blog documents everything I'm doing regarding penetration testing, red teaming, and exploit development — in hopes that this will be useful for someone else too, other than just me demonstrating the work I've done.
 
