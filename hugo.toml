@@ -31,7 +31,7 @@ pagination.pagerSize = 10
       readOtherPosts = "Read other writeups"
       [languages.en.params.logo]
         logoText = "RedMe ~$"
-        logoHomeLink = "/"
+        logoHomeLink = "/RedMe/"
 
     [languages.en.menu]
       [[languages.en.menu.main]]
