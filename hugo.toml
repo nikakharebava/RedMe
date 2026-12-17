@@ -1,0 +1,48 @@
+baseURL = "https://nikakharebava.github.io/RedMe/"
+languageCode = "en-us"
+theme = "terminal"
+pagination.pagerSize = 10
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[markup.highlight]
+  style = "github"
+  lineNos = false
+  codeFences = true
+  guessSyntax = true
+
+[params]
+  contentTypeName = "pentest-labs"
+  themeColor = "red"
+  showMenuItems = 3
+  fullWidthTheme = false
+  centerTheme = true
+
+[languages]
+  [languages.en]
+    title = "RedMe"
+    copyright = "Nika Kharebava"
+    [languages.en.params]
+      subtitle = "Penetration Testing / Red Teaming / Exploit Dev"
+      keywords = "pentesting, red team, ctf, htb, exploit, writeup"
+      menuMore = "Show more"
+      readMore = "Read more"
+      readOtherPosts = "Read other writeups"
+      [languages.en.params.logo]
+        logoText = "RedMe ~$"
+        logoHomeLink = "/"
+
+    [languages.en.menu]
+      [[languages.en.menu.main]]
+        identifier = "pentest-labs"
+        name = "Pentest Labs"
+        url = "/pentest-labs/"
+      [[languages.en.menu.main]]
+        identifier = "maldev"
+        name = "MalDev"
+        url = "/maldev/"
+      [[languages.en.menu.main]]
+        identifier = "tags"
+        name = "Tags"
+        url = "/tags/"
