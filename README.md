@@ -4,7 +4,7 @@
 
 I'm **Nika Kharebava**. This repository is a Hugo blog documenting everything I'm doing regarding penetration testing, red teaming, and exploit development — in hopes that this will be useful for someone else too.
 
-**[Blog](https://nikakharebava.github.io/RedMe/)** · **[LinkedIn](https://www.linkedin.com/in/nkharebava/)** · **[Twitter](https://twitter.com/kharebava_nika)**
+**[Blog](https://nikakharebava.github.io/RedMe/)** · **[LinkedIn](https://www.linkedin.com/in/nkharebava/)** · **[Twitter](https://x.com/nikakharebva)**
 
 ## Sections
 

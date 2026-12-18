@@ -17,5 +17,5 @@ I'm **Nika Kharebava**. This blog documents everything I'm doing regarding penet
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/nkharebava/)
-- [Twitter](https://twitter.com/kharebava_nika)
+- [Twitter](https://x.com/nikakharebva)
 - [GitHub](https://github.com/nikakharebava)
